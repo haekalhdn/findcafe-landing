@@ -1,6 +1,6 @@
 # FindCafe
 
-Landing page FindCafe untuk mengenalkan cara mencari kafe tempat belajar atau kerja di sekitar UI, Depok. Demo menampilkan layar Ruang Baca dan data contoh.
+Landing page FindCafe untuk mengenalkan cara mencari kafe tempat belajar atau kerja di sekitar UI, Depok. Demo web menampilkan contoh layar Ruang Baca. Tombol **Buka prototipe** membuka Proto Mahasiswa B08.
 
 ## Pengembangan lokal
 
