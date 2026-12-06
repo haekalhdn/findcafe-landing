@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="id" data-type="software">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbf9f3">
+    <meta name="description" content="Temukan kafe untuk belajar atau kerja di sekitar UI, Depok. Cek fasilitas, jam buka, dan perkiraan keramaian sebelum berangkat.">
+    <meta name="page-type" content="software">
+    <meta name="site-kind" content="software">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="FindCafe · Kafe yang pas buat fokus">
+    <meta property="og:description" content="Cari kafe di sekitar UI, Depok, sesuai fasilitas dan suasana yang kamu butuhkan.">
+    <link rel="icon" href="/images/findcafe-mark.svg" type="image/svg+xml">
+    <title>FindCafe · Kafe yang pas buat fokus</title>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body id="awal">
+    <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="icon-pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 5-8 10-8 10S4 15 4 10a8 8 0 1 1 16 0Z"/>
+        <circle cx="12" cy="10" r="2.5"/>
+      </symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14m-6-6 6 6-6 6"/>
+      </symbol>
+      <symbol id="icon-diagonal" viewBox="0 0 24 24">
+        <path d="M7 17 17 7M7 7h10v10"/>
+      </symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/>
+      </symbol>
+      <symbol id="icon-sliders" viewBox="0 0 24 24">
+        <path d="M4 7h5m4 0h7M4 17h8m4 0h4"/>
+        <circle cx="11" cy="7" r="2"/><circle cx="14" cy="17" r="2"/>
+      </symbol>
+      <symbol id="icon-chart" viewBox="0 0 24 24">
+        <path d="M4 19h16M7 16v-4m5 4V5m5 11V9"/>
+      </symbol>
+      <symbol id="icon-plug" viewBox="0 0 24 24">
+        <path d="M9 3v4m6-4v4M7 7h10v3a5 5 0 0 1-5 5v6m-5-11a5 5 0 0 0 5 5"/>
+      </symbol>
+      <symbol id="icon-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2.5"/>
+      </symbol>
+      <symbol id="icon-wifi" viewBox="0 0 24 24">
+        <path d="M3.5 9a13 13 0 0 1 17 0M6.5 12a8.4 8.4 0 0 1 11 0m-8 3a4 4 0 0 1 5 0M12 18h.01"/>
+      </symbol>
+    </svg>
+
+    <header class="site-header nav">
+      <a class="skip-link" href="#main">Ke konten utama</a>
+      <div class="shell header-inner">
+        <a class="home-link" href="#awal" aria-label="FindCafe, kembali ke awal">
+          <img src="/images/findcafe-logo.svg" width="146" height="30" alt="FindCafe">
+        </a>
+        <nav class="site-nav" aria-label="Navigasi utama">
+          <a href="#keunggulan">Keunggulan</a>
+          <a href="#demo">Cara kerja</a>
+        </nav>
+        <a class="button button-small button-outline" href="https://www.figma.com/proto/thauvYCBb5GWwWkxxWUVt0/FindCafe-Prototype-TK2?node-id=44-733&amp;page-id=35%3A152&amp;starting-point-node-id=44%3A733&amp;scaling=scale-down&amp;show-proto-sidebar=1" target="_blank" rel="noopener noreferrer">
+          Buka prototipe <svg class="icon" aria-hidden="true"><use href="#icon-diagonal"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title" data-enter>
+        <div class="shell hero-layout">
+          <div class="hero-copy">
+            <p class="location"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg> Sekitar UI, Depok</p>
+            <h1 id="hero-title">Kafe yang pas<br>buat fokus.</h1>
+            <p class="hero-description">Cari tempat belajar atau kerja yang sesuai kebutuhanmu. Cek fasilitas, jam buka, dan perkiraan keramaian sebelum berangkat.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#demo">
+                Coba demo <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              </a>
+              <a class="text-link" href="#keunggulan">Lihat keunggulan</a>
+            </div>
+          </div>
+
+          <div class="hero-scene" data-visual>
+            <img class="hero-photo" src="/images/kopi-teduh-hero.webp" width="1440" height="960" alt="Meja kayu dengan buku catatan dan kopi, di samping jendela kafe" fetchpriority="high">
+            <div class="hero-device">
+              <img src="/images/screen-beranda.webp" width="360" height="800" alt="Beranda FindCafe menampilkan pencarian, filter, pilihan area, dan daftar kafe" fetchpriority="high">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="benefits" id="keunggulan" aria-labelledby="benefits-title">
+        <div class="shell benefits-layout">
+          <h2 id="benefits-title">Pilih kafe sebelum berangkat.</h2>
+          <div class="benefit-list">
+            <article class="benefit">
+              <span class="benefit-icon"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg></span>
+              <h3>Lokasi dekat kampus</h3>
+              <p>Telusuri nama kafe atau pilih area seperti Kukusan, Beji, dan Margonda.</p>
+            </article>
+            <article class="benefit">
+              <span class="benefit-icon"><svg class="icon" aria-hidden="true"><use href="#icon-plug"/></svg></span>
+              <h3>Fasilitas dan jam buka</h3>
+              <p>Lihat Wi-Fi, stopkontak, dan jam buka saat memilih tempat.</p>
+            </article>
+            <article class="benefit">
+              <span class="benefit-icon"><svg class="icon" aria-hidden="true"><use href="#icon-chart"/></svg></span>
+              <h3>Perkiraan keramaian</h3>
+              <p>Lihat jam yang cenderung sepi, beserta sumber dan waktu pembaruan perkiraan.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo" id="demo" aria-labelledby="demo-title">
+        <div class="shell demo-layout">
+          <div class="demo-copy">
+            <h2 id="demo-title">Dari cari kafe sampai siap berangkat.</h2>
+            <p>Pilih langkah untuk melihat FindCafe saat dipakai mencari tempat belajar.</p>
+            <div class="demo-tabs" role="tablist" aria-label="Langkah demo FindCafe" aria-orientation="vertical">
+              <button class="demo-tab" type="button" role="tab" id="tab-cari" aria-selected="true" aria-controls="panel-cari">
+                <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+                <span>Cari kafe</span>
+                <svg class="icon tab-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              </button>
+              <button class="demo-tab" type="button" role="tab" id="tab-filter" aria-selected="false" aria-controls="panel-filter" tabindex="-1">
+                <svg class="icon" aria-hidden="true"><use href="#icon-sliders"/></svg>
+                <span>Atur filter</span>
+                <svg class="icon tab-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              </button>
+              <button class="demo-tab" type="button" role="tab" id="tab-ramai" aria-selected="false" aria-controls="panel-ramai" tabindex="-1">
+                <svg class="icon" aria-hidden="true"><use href="#icon-chart"/></svg>
+                <span>Cek keramaian</span>
+                <svg class="icon tab-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              </button>
+            </div>
+            <p class="demo-note">Demo memakai data dan foto ilustrasi.</p>
+          </div>
+
+          <div class="demo-stage" data-visual>
+            <div class="demo-panel" id="panel-cari" role="tabpanel" aria-labelledby="tab-cari" tabindex="0">
+              <div class="demo-device"><img src="/images/screen-beranda.webp" width="360" height="800" alt="Pilihan Kukusan, Beji, dan Margonda di Beranda FindCafe" decoding="async"></div>
+              <div class="demo-detail">
+                <img class="detail-photo" src="/images/ruang-baca-kopi.webp" width="640" height="427" alt="Meja belajar bersama di depan rak buku kafe" loading="lazy" decoding="async">
+                <h3>Mulai dari area kampus</h3>
+                <p>Misalnya, pilih Kukusan untuk mempersempit pencarian ke area yang kamu tuju.</p>
+              </div>
+            </div>
+            <div class="demo-panel" id="panel-filter" role="tabpanel" aria-labelledby="tab-filter" tabindex="0" hidden>
+              <div class="demo-device"><img src="/images/screen-filter.webp" width="360" height="800" alt="Panel Filter dengan pilihan Sepi, Wi-Fi, Stopkontak, dan Buka sekarang" decoding="async"></div>
+              <div class="demo-detail">
+                <img class="detail-photo" src="/images/seduh-margo.webp" width="640" height="427" alt="Meja kafe dengan minuman dingin dan bar kopi di belakangnya" loading="lazy" decoding="async">
+                <h3>Pilih yang kamu butuhkan</h3>
+                <p>Ada tugas yang harus dikirim? Centang Wi-Fi dan stopkontak sebelum melihat hasil.</p>
+              </div>
+            </div>
+            <div class="demo-panel" id="panel-ramai" role="tabpanel" aria-labelledby="tab-ramai" tabindex="0" hidden>
+              <div class="demo-device"><img src="/images/screen-keramaian.webp" width="360" height="800" alt="Tab Keramaian Kopi Teduh menampilkan perkiraan hari ini, sumber mitra, dan waktu pembaruan" decoding="async"></div>
+              <div class="demo-detail">
+                <img class="detail-photo" src="/images/kopi-teduh.webp" width="640" height="427" alt="Meja dengan secangkir kopi di dekat jendela Kopi Teduh" loading="lazy" decoding="async">
+                <h3>Lihat jam yang lebih sepi</h3>
+                <p>Di contoh ini, Kopi Teduh diperkirakan lebih tenang pada pukul 14.00 daripada pukul 16.00.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing" aria-labelledby="closing-title">
+        <div class="shell closing-inner">
+          <div>
+            <h2 id="closing-title">Mau belajar di mana hari ini?</h2>
+            <p>Coba buka Filter dari Beranda atau lihat tab Keramaian di prototipe.</p>
+          </div>
+          <a class="button button-outline" href="https://www.figma.com/proto/thauvYCBb5GWwWkxxWUVt0/FindCafe-Prototype-TK2?node-id=44-733&amp;page-id=35%3A152&amp;starting-point-node-id=44%3A733&amp;scaling=scale-down&amp;show-proto-sidebar=1" target="_blank" rel="noopener noreferrer">
+            Buka prototipe <svg class="icon" aria-hidden="true"><use href="#icon-diagonal"/></svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <a class="home-link" href="#awal" aria-label="FindCafe, kembali ke awal">
+          <img src="/images/findcafe-logo.svg" width="132" height="27" alt="FindCafe">
+        </a>
+        <a class="text-link" href="#awal">Kembali ke atas</a>
+      </div>
+    </footer>
+  </body>
+</html>
