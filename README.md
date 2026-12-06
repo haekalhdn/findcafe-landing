@@ -15,8 +15,8 @@ npm run dev
 
 Jalankan `npm run build` untuk membuat berkas produksi di `dist`. Gunakan `npm run preview` untuk membukanya secara lokal.
 
-## Deploy ke Vercel
+## GitHub Pages
 
-Impor repositori privat dari GitHub ke Vercel. Konfigurasi Vite, perintah build, dan folder keluaran sudah tersedia di `vercel.json`. Halaman ini berjalan tanpa environment variable atau basis data.
+Situs dipublikasikan melalui GitHub Actions setiap kali cabang `main` menerima commit. Workflow menjalankan `npm ci`, membangun situs, lalu mengunggah folder `dist` ke GitHub Pages.
 
-Setelah deploy produksi, buka URL publik di jendela tanpa login dan simpan URL yang berhasil diakses ke `link-landing-page.txt` untuk pengumpulan.
+[Buka landing page FindCafe](https://haekalhdn.github.io/findcafe-landing/)
