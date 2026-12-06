@@ -56,7 +56,13 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar { display: none; }
+
 body { margin: 0; }
 img { display: block; max-inline-size: 100%; }
 a { color: inherit; }
