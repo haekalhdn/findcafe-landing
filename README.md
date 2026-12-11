@@ -1,6 +1,6 @@
 # FindCafe
 
-Landing page FindCafe untuk mengenalkan cara mencari kafe tempat belajar atau kerja di sekitar UI, Depok. Landing page menampilkan Beranda, Filter, dan Keramaian dari Proto Mahasiswa B08. Tombol **Buka prototipe** membuka versi Figma yang sama.
+Landing page FindCafe untuk mengenalkan cara mencari kafe tempat belajar atau kerja di sekitar UI, Depok. Landing page menampilkan Beranda, Filter, dan Keramaian dari Proto Mahasiswa B08. Tombol **Try FindCafe** membuka prototipe Iterasi 2 di Figma.
 
 ## Buka di browser
 
